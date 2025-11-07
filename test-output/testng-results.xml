@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-07T14:13:23 CST" name="Default suite" finished-at="2025-11-07T14:13:39 CST" duration-ms="15752">
+    <groups>
+    </groups>
+    <test started-at="2025-11-07T14:13:23 CST" name="Default test" finished-at="2025-11-07T14:13:39 CST" duration-ms="15752">
+      <class name="Integracion.ComprasIntegracion">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Integracion.ComprasIntegracion@245b4bdc]" started-at="2025-11-07T14:13:23 CST" name="setUp" finished-at="2025-11-07T14:13:28 CST" duration-ms="4274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="seleccionarProducto()[pri:0, instance:Integracion.ComprasIntegracion@245b4bdc]" started-at="2025-11-07T14:13:28 CST" name="seleccionarProducto" finished-at="2025-11-07T14:13:28 CST" duration-ms="701" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- seleccionarProducto -->
+        <test-method signature="seleccionarVariante()[pri:1, instance:Integracion.ComprasIntegracion@245b4bdc]" started-at="2025-11-07T14:13:28 CST" name="seleccionarVariante" finished-at="2025-11-07T14:13:29 CST" depends-on-methods="Integracion.ComprasIntegracion.seleccionarProducto" duration-ms="205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- seleccionarVariante -->
+        <test-method signature="agregarProductoConCantidadYSubtotal()[pri:2, instance:Integracion.ComprasIntegracion@245b4bdc]" started-at="2025-11-07T14:13:29 CST" name="agregarProductoConCantidadYSubtotal" finished-at="2025-11-07T14:13:29 CST" depends-on-methods="Integracion.ComprasIntegracion.seleccionarVariante" duration-ms="398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- agregarProductoConCantidadYSubtotal -->
+        <test-method signature="agregarDosProductosMas()[pri:3, instance:Integracion.ComprasIntegracion@245b4bdc]" started-at="2025-11-07T14:13:29 CST" name="agregarDosProductosMas" finished-at="2025-11-07T14:13:30 CST" depends-on-methods="Integracion.ComprasIntegracion.agregarProductoConCantidadYSubtotal" duration-ms="1381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- agregarDosProductosMas -->
+        <test-method signature="eliminarUnProductoDeLaTabla()[pri:4, instance:Integracion.ComprasIntegracion@245b4bdc]" started-at="2025-11-07T14:13:30 CST" name="eliminarUnProductoDeLaTabla" finished-at="2025-11-07T14:13:32 CST" depends-on-methods="Integracion.ComprasIntegracion.agregarDosProductosMas" duration-ms="1151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- eliminarUnProductoDeLaTabla -->
+        <test-method signature="guardarCompraYValidarRedireccion()[pri:5, instance:Integracion.ComprasIntegracion@245b4bdc]" started-at="2025-11-07T14:13:32 CST" name="guardarCompraYValidarRedireccion" finished-at="2025-11-07T14:13:32 CST" depends-on-methods="Integracion.ComprasIntegracion.eliminarUnProductoDeLaTabla" duration-ms="749" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- guardarCompraYValidarRedireccion -->
+        <test-method signature="validarActualizacionDeStock()[pri:6, instance:Integracion.ComprasIntegracion@245b4bdc]" started-at="2025-11-07T14:13:32 CST" name="validarActualizacionDeStock" finished-at="2025-11-07T14:13:39 CST" depends-on-methods="Integracion.ComprasIntegracion.guardarCompraYValidarRedireccion" duration-ms="6803" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validarActualizacionDeStock -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Integracion.ComprasIntegracion@245b4bdc]" started-at="2025-11-07T14:13:39 CST" name="tearDown" finished-at="2025-11-07T14:13:39 CST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Integracion.ComprasIntegracion -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
